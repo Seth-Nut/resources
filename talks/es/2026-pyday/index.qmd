@@ -1,0 +1,74 @@
+---
+title:  "Lo que nadie te dice sobre la IA generativa"
+subtitle: "Pyday 2026"
+author: 
+  - "Francisco Alfaro"
+  - "Valeska Canales"
+categories: [ai, llm, python]
+date: "2026-06-05"
+image: "images/pyday2026.webp"
+links:
+- icon: globe
+  icon_pack: fas
+  name: Material
+  url: https://fralfaro.github.io/talks/ai/pyday_2026.html#/section
+- icon: instagram
+  icon_pack: fab
+  name: instagram
+  url: https://www.instagram.com/p/DZA12Qyj5A5/?utm_source=ig_web_copy_link&stkn=MzRlODBiNWFlZA==
+
+filters:
+   - lightbox
+lightbox: auto
+---
+
+```{r}
+#| echo: false
+#| results: asis
+source(here::here("R/utils.R"))
+read_yaml_talks_pt()
+```
+
+------------------------------------------------------------------------
+
+## 🤖 Charla: *Lo que nadie te dice sobre la IA generativa: límites, técnicas y lo que viene*
+
+En la quinta edición de **PyDay Valparaíso**, realizada en la **Casa Central de la Universidad Técnica Federico Santa María**, Francisco Alfaro y Valeska Canales presentaron una mirada técnica y honesta sobre las posibilidades de la inteligencia artificial generativa.
+
+El evento se realizó el **5 de junio de 2026, entre las 10:00 y las 17:00 h**, con participación gratuita, en el **Salón A2**. Fue una jornada de talleres y charlas para aprender, compartir experiencias y conectar con la comunidad Python.
+
+### 🌟 Una Herramienta para Innovar
+
+Durante la charla, se revisaron los principales conceptos y desafíos que deben considerar quienes construyen soluciones con modelos de lenguaje:
+
+* Fundamentos y límites de los LLM: predicción, alucinaciones, contexto y sesgos
+* Técnicas como **prompt engineering**, **RAG** y **fine-tuning**
+* Agentes, herramientas, **MCP** y nuevas formas de programar con lenguaje natural
+* Seguridad, incluyendo **prompt injection**, jailbreaking y validación de resultados
+
+La propuesta invitó a comprender que un modelo de lenguaje no reemplaza el criterio técnico: sus respuestas deben evaluarse, verificarse y utilizarse dentro de sistemas diseñados de manera responsable.
+
+También se revisaron tendencias que ya están transformando el desarrollo con Python, como el uso local de modelos pequeños y especializados, la memoria persistente y los avances en razonamiento formal.
+
+### 👏 Agradecimientos
+
+Agradecemos especialmente al equipo organizador de **PyDay Valparaíso** por impulsar esta quinta edición y por abrir un espacio gratuito de aprendizaje en torno a Python, la inteligencia artificial y la tecnología.
+
+Asimismo, agradecemos a todas las personas que participaron en la jornada y enriquecieron la conversación con sus preguntas, experiencias e interés por construir soluciones útiles y responsables.
+
+### 📷 Fotos del Evento
+
+::: {style="display: grid; grid-template-columns: repeat(1, 1fr); grid-gap: 1em;"}
+![](images/img_02.jpeg){group="pyday-valparaiso-2026" width="600"}
+
+![](images/img_01.jpeg){group="pyday-valparaiso-2026" width="600"}
+
+:::
+
+
+
+### 📋 Sobre *PyDay Valparaíso 2026*
+
+**PyDay Valparaíso 2026** fue un espacio de encuentro para la comunidad Python, con talleres interactivos y charlas inspiradoras en un ambiente creativo y colaborativo.
+
+La charla **«Lo que nadie te dice sobre la IA generativa»** mostró que conocer los límites, las técnicas y los riesgos de estas herramientas es fundamental para desarrollar aplicaciones más útiles, seguras y responsables. ¡Sigamos explorando las posibilidades de Python y la inteligencia artificial! 🌱

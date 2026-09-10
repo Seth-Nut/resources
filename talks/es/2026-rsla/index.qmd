@@ -1,0 +1,69 @@
+---
+title:  "HHola Quarto: compartir, colaborar y reimaginar"
+subtitle: "RSLA26"
+author: 
+  - "Francisco Alfaro"
+categories: [quarto, r, educacion]
+date: "2026-08-26"
+image: "images/rs_latam_logo.jpeg"
+links:
+- icon: globe
+  icon_pack: fas
+  name: Material
+  url: https://fralfaro.github.io/talks/hello-quarto/presentacion_rsla26.html#/hello-quarto-title
+- icon: linkedin
+  icon_pack: fab
+  name: linkedin
+  url: https://www.linkedin.com/posts/rs-latam_rsla26-rsla26-researchsoftware-activity-7498511092462219264-YBgw?utm_source=share&utm_medium=member_desktop&rcm=ACoAABW-gAgB7do22NXOYm3_l0xBh_2h985EFvc
+
+filters:
+   - lightbox
+lightbox: auto
+---
+
+```{r}
+#| echo: false
+#| results: asis
+source(here::here("R/utils.R"))
+read_yaml_talks_pt()
+```
+
+------------------------------------------------------------------------
+
+## 🤖 Charla: *Hola Quarto: compartir, colaborar y reimaginar la escritura científica reproducible*
+
+En el marco de **Research Software Latinoamérica (RSLA26)**, la I Conferencia internacional de software de investigación en Latinoamérica, Francisco Alfaro presentó la charla **«Hola Quarto: compartir, colaborar y reimaginar la escritura científica reproducible»**.
+
+RSLA26 reunió a personas que desarrollan, utilizan, mantienen y sostienen software de investigación en América Latina. La conferencia promovió el intercambio de experiencias, la colaboración regional y la construcción de comunidades en torno a una ciencia abierta y soberana.
+
+### 🌟 Escritura científica reproducible con Quarto
+
+**Quarto** es un sistema abierto de publicación científica y técnica que permite crear, a partir de un mismo documento fuente:
+
+- artículos y documentos reproducibles;
+- presentaciones interactivas; y
+- sitios web académicos.
+
+Durante la charla se exploró cómo instalar y configurar Quarto, integrar código en **R** o **Python** junto con texto, ecuaciones y visualizaciones, y publicar materiales científicos claros, accesibles y fáciles de compartir.
+
+También se presentaron extensiones como **WebR**, **Pyodide** y **Shiny**, que permiten construir recursos dinámicos e interactivos directamente desde el flujo de trabajo de investigación.
+
+La propuesta invitó a reimaginar la escritura científica como una práctica abierta y colaborativa, en la que el código, los datos, los resultados y la narrativa pueden convivir en un mismo espacio y contribuir a fortalecer el ecosistema regional de software de investigación.
+
+### 👏 Agradecimientos
+
+Agradezco al equipo organizador de **Research Software Latinoamérica** por la invitación y por generar este espacio de encuentro para compartir experiencias, herramientas y perspectivas sobre el futuro del software de investigación en la región.
+
+Asimismo, agradezco a todas las personas que participaron en la charla y contribuyeron a la conversación sobre reproducibilidad, colaboración y comunicación científica abierta.
+
+### 📷 Registro de la actividad
+
+::: {style="display: grid; grid-template-columns: repeat(1, 1fr); grid-gap: 1em;"}
+![](images/img_01.jpeg){group="uah-quarto" width="600"}
+:::
+
+### 📋 Sobre RSLA26
+
+La primera edición de **Research Software Latinoamérica** se realizó de manera virtual entre el **25 y el 28 de agosto de 2026**, como parte de **Equersa** (*Equitable global collaboration and opportunity in Research Software*), una iniciativa coordinada de conferencias del Sur Global.
+
+RSLA26 buscó abrir conversaciones regionales sobre soberanía tecnológica, ciencia abierta y el papel del software de investigación en la construcción de una comunidad científica más colaborativa, sostenible y soberana.

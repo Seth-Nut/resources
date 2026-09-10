@@ -37,11 +37,11 @@ read_yaml_talks_pt()
 
 ## 🤖 Charla: *Hola Quarto - compartir • colaborar • enseñar • reimaginar*
 
-En el marco de los **Seminarios y Talleres de Matemáticas y Educación STEM** organizados por la **Universidad Técnica Federico Santa María**, se impartió una  charla introductoria a Quarto, una herramienta moderna y versátil que facilita la creación de:
+En el marco de los **Seminarios y Talleres de Matemáticas y Educación STEM** organizados por la **Universidad Técnica Federico Santa María**, se impartió una charla introductoria a Quarto, una herramienta moderna y versátil que facilita la creación de:
 
-* Documentos académicos reproducibles
-* Presentaciones interactivas
-* Sitios web dinámicos
+-   Documentos académicos reproducibles
+-   Presentaciones interactivas
+-   Sitios web dinámicos
 
 Todo ello de manera integrada, desde un mismo entorno de trabajo.
 
@@ -49,10 +49,10 @@ Todo ello de manera integrada, desde un mismo entorno de trabajo.
 
 Durante la charla, los participantes pudieron explorar:
 
-* Cómo instalar y configurar Quarto.
-* Creación de documentos reproducibles en PDF, Word y HTML.
-* Elaboración de presentaciones interactivas con RevealJS.
-* Construcción de sitios web académicos y proyectos colaborativos.
+-   Cómo instalar y configurar Quarto.
+-   Creación de documentos reproducibles en PDF, Word y HTML.
+-   Elaboración de presentaciones interactivas con RevealJS.
+-   Construcción de sitios web académicos y proyectos colaborativos.
 
 La propuesta busca fomentar una **cultura de compartir y colaborar en la docencia e investigación**, facilitando la integración de buenas prácticas en reproducibilidad científica.
 
@@ -86,10 +86,9 @@ Asimismo, extendemos nuestro reconocimiento al **Departamento de Matemática de 
 ![](images/img_10.jpeg){group="emma-latex"}
 
 ![](images/img_02.jpeg){group="emma-latex"}
-
 :::
 
-### 📋  Sobre *Sumemos Ideas*
+### 📋 Sobre *Sumemos Ideas*
 
 **Sumemos Ideas** es un espacio de innovación y encuentro que busca integrar **matemáticas, educación y tecnología**, brindando talleres y charlas que inspiran a docentes, estudiantes y la comunidad en general a reimaginar cómo compartimos el conocimiento.
 

@@ -1,0 +1,67 @@
+---
+title:  "Hola Quarto: compartir • colaborar • enseñar • reimaginar"
+subtitle: "3° ciclo de formación docente"
+author: 
+  - "Francisco Alfaro"
+categories: [quarto, python, educacion]
+date: "2026-01-13"
+image: "images/uah.png"
+links:
+- icon: globe
+  icon_pack: fas
+  name: Material
+  url: https://fralfaro.github.io/talks/hello-quarto/presentacion_uah.html
+- icon: instagram
+  icon_pack: fab
+  name: instagram
+  url: https://www.instagram.com/p/DTK7xvejY16/
+
+filters:
+   - lightbox
+lightbox: auto
+---
+
+```{r}
+#| echo: false
+#| results: asis
+source(here::here("R/utils.R"))
+read_yaml_talks_pt()
+```
+
+------------------------------------------------------------------------
+
+## 🤖 Taller: *Hola Quarto - compartir • colaborar • enseñar • reimaginar*
+
+En el marco del **Tercer ciclo de formación docente: Tecnología y enseñanza de la matemática**, se impartió el taller **«Hola Quarto: compartir • colaborar • enseñar • reimaginar»**, a cargo de **Francisco Alfaro**.
+
+La actividad se realizó el **13 de enero de 2026, a las 10:00 h**, vía Zoom, y estuvo orientada a explorar nuevas formas de crear y compartir materiales para la enseñanza de la matemática.
+
+### 🌟 Una Herramienta para Innovar
+
+Durante el taller, los participantes pudieron conocer **Quarto**, una herramienta abierta y versátil que facilita la creación de:
+
+-   Documentos profesionales y reproducibles
+-   Presentaciones interactivas
+-   Sitios web
+
+Todo ello de manera integrada, combinando texto, código, visualizaciones y narrativa desde un mismo archivo fuente.
+
+La propuesta busca fomentar una **cultura de compartir y colaborar en la docencia**, facilitando la creación de materiales claros, flexibles y reutilizables para distintos contextos educativos.
+
+### 👏 Agradecimientos
+
+Agradecemos especialmente al equipo organizador del **Tercer ciclo de formación docente** por la invitación y por generar este espacio de encuentro en torno a la tecnología y la enseñanza de la matemática.
+
+Asimismo, agradecemos a todas las personas que participaron en el taller y contribuyeron a una conversación abierta sobre las posibilidades de Quarto para comunicar, enseñar y aprender.
+
+### 📷 Fotos del Taller
+
+::: {style="display: grid; grid-template-columns: repeat(1, 1fr); grid-gap: 1em;"}
+![](images/uah.jpeg){group="uah-quarto" width="600"}
+:::
+
+### 📋 Sobre el Tercer ciclo de formación docente
+
+El **Tercer ciclo de formación docente: Tecnología y enseñanza de la matemática** es un espacio dedicado a explorar herramientas y estrategias que apoyan la labor docente y enriquecen las experiencias de aprendizaje.
+
+Este primer taller invitó a conocer Quarto como un entorno para producir recursos reproducibles y compartir conocimiento de forma clara, colaborativa y accesible. ¡Sigamos reimaginando la enseñanza con tecnología! 🌱

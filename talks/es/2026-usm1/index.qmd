@@ -1,0 +1,73 @@
+---
+title:  "Taller: Git + GitLab"
+subtitle: "Capacitaciones USM 2026"
+author: 
+  - "Francisco Alfaro"
+  - "Valeska Canales"
+categories: [git, gitlab, educacion]
+date: "2026-08-25"
+image: "images/usm.png"
+links:
+- icon: globe
+  icon_pack: fas
+  name: Material
+  url: https://github.com/Seth-Nut/resources/tree/main/talks/es/2026-usm1/git_gitlab.pdf
+
+
+filters:
+   - lightbox
+lightbox: auto
+---
+
+```{r}
+#| echo: false
+#| results: asis
+source(here::here("R/utils.R"))
+read_yaml_talks_pt()
+```
+
+------------------------------------------------------------------------
+
+## 🧰 Taller: *Git + GitLab*
+
+En este taller se presentó un flujo de trabajo práctico para gestionar proyectos y colaborar mediante **Git** y **GitLab**, desde la creación de un repositorio local hasta la publicación y revisión de cambios en un repositorio remoto.
+
+### 🌟 Contenidos del taller
+
+Durante la sesión se revisaron los conceptos y herramientas fundamentales:
+
+-   Control de versiones y registro del historial de cambios.
+-   Diferencias y relación entre **Git**, **GitLab** y **GitHub**.
+-   Creación y conexión de repositorios locales y remotos.
+-   Comandos básicos: `git init`, `git add`, `git commit`, `git pull` y `git push`.
+-   Ramas (*branches*), fusiones (*merge*) y resolución de conflictos.
+-   *Merge requests* para revisar y colaborar sobre el código.
+-   Integración del control de versiones en **Visual Studio Code**.
+
+### 🔁 Flujo de trabajo básico
+
+Un flujo habitual comienza con la edición de archivos en el directorio de trabajo. Luego los cambios se preparan en el área de *staging*, se registran mediante un *commit* y finalmente se sincronizan con el repositorio remoto.
+
+``` bash
+git status
+git add .
+git commit -m "Describe el cambio"
+git pull
+git push
+```
+
+La práctica recomendada es mantener *commits* pequeños y descriptivos, actualizar el repositorio antes de publicar cambios y excluir archivos innecesarios mediante `.gitignore`.
+
+### 👏 Agradecimientos
+
+Agradecemos a la **Dirección de Transformación Digital** por la organización del espacio, y a todas las personas participantes por sus preguntas, ejemplos y disposición para aprender herramientas de colaboración y desarrollo.
+
+### 📷 Fotos del Taller
+
+::: {style="display: grid; grid-template-columns: repeat(1, 1fr); grid-gap: 1em;"}
+![](images/git_01.png){group="git-gitlab-taller" width="600"}
+:::
+
+### 📋 Para seguir practicando
+
+La documentación oficial de [Git](https://git-scm.com/docs), [GitLab](https://docs.gitlab.com/) y [Visual Studio Code](https://code.visualstudio.com/docs) ofrece referencias y tutoriales para profundizar en el control de versiones, la colaboración y la automatización de proyectos.
