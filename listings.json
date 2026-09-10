@@ -18,8 +18,20 @@
     ]
   },
   {
+    "listing": "/research/index.html",
+    "items": [
+      "/research/en/2022-ambiagua/index.html"
+    ]
+  },
+  {
     "listing": "/index.html",
     "items": [
+      "/talks/es/2026-usm2/index.html",
+      "/talks/es/2026-rsla/index.html",
+      "/talks/es/2026-usm1/index.html",
+      "/talks/es/2026-pyday/index.html",
+      "/talks/es/2026-datafrontiers/index.html",
+      "/talks/es/2026-uah/index.html",
       "/talks/es/2025-mes13/index.html",
       "/talks/es/2025-jnedes/index.html",
       "/talks/es/2025-jnem/index.html",
@@ -89,12 +101,6 @@
     ]
   },
   {
-    "listing": "/research/index.html",
-    "items": [
-      "/research/en/2022-ambiagua/index.html"
-    ]
-  },
-  {
     "listing": "/teaching/index.html",
     "items": [
       "/teaching/big_data/index.html",
@@ -110,6 +116,12 @@
   {
     "listing": "/talks/index.html",
     "items": [
+      "/talks/es/2026-usm2/index.html",
+      "/talks/es/2026-rsla/index.html",
+      "/talks/es/2026-usm1/index.html",
+      "/talks/es/2026-pyday/index.html",
+      "/talks/es/2026-datafrontiers/index.html",
+      "/talks/es/2026-uah/index.html",
       "/talks/es/2025-mes13/index.html",
       "/talks/es/2025-jnedes/index.html",
       "/talks/es/2025-jnem/index.html",
