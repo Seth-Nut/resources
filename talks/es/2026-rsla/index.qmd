@@ -1,5 +1,5 @@
 ---
-title:  "HHola Quarto: compartir, colaborar y reimaginar"
+title:  "Hola Quarto: compartir, colaborar y reimaginar"
 subtitle: "RSLA26"
 author: 
   - "Francisco Alfaro"
@@ -40,9 +40,9 @@ RSLA26 reunió a personas que desarrollan, utilizan, mantienen y sostienen softw
 
 **Quarto** es un sistema abierto de publicación científica y técnica que permite crear, a partir de un mismo documento fuente:
 
-- artículos y documentos reproducibles;
-- presentaciones interactivas; y
-- sitios web académicos.
+-   artículos y documentos reproducibles;
+-   presentaciones interactivas; y
+-   sitios web académicos.
 
 Durante la charla se exploró cómo instalar y configurar Quarto, integrar código en **R** o **Python** junto con texto, ecuaciones y visualizaciones, y publicar materiales científicos claros, accesibles y fáciles de compartir.
 

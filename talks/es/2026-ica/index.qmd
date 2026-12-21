@@ -1,0 +1,82 @@
+---
+title: "IEEE ICA-ACCA 2026"
+subtitle: "Concepción 2026"
+author:
+  - "Francisco Alfaro"
+  - "Mauricio Araya"
+  - "Patricio Olivares"
+categories: [educacion, ai, investigacion]
+date: "2026-12-09"
+image: "images/logo-ieee.png"
+location: "Universidad del Bío-Bío, Concepción"
+links:
+- icon: file-pdf
+  icon_pack: fas
+  name: Presentación
+  url: https://github.com/Seth-Nut/resources/blob/main/talks/es/2026-ica/presentacion.pdf
+- icon: building-columns
+  icon_pack: fas
+  name: Congreso
+  url: https://ieee-ica-acca-2026.ubiobio.cl/
+
+filters:
+  - lightbox
+lightbox: auto
+---
+
+```{r}
+#| echo: false
+#| results: asis
+source(here::here("R/utils.R"))
+read_yaml_talks_pt()
+```
+
+------------------------------------------------------------------------
+
+## 🎉 Participación en IEEE ICA-ACCA 2026
+
+Participamos en **IEEE ICA-ACCA 2026**, realizado los días **9, 10 y 11 de diciembre de 2026** en la **Universidad del Bío-Bío**, en la ciudad de **Concepción**.
+
+## 💡 Ponencia: *Evaluación por Componentes de un Marco MDP para la Planificación de Trayectorias Académicas*
+
+***Evidencia observacional sobre la permanencia estudiantil***, un trabajo de **Francisco Alfaro**, **Mauricio Araya** y **Patricio Olivares** (Departamento de Electrónica, Universidad Técnica Federico Santa María), presentado por Francisco Alfaro.
+
+### 🔍 La motivación
+
+Si un estudiante reprueba Cálculo, ¿qué le conviene inscribir: **reforzar** lo reprobado, **consolidar** combinando ambos o **avanzar** con ramos nuevos? El trabajo adapta un marco de **Procesos de Decisión de Markov (MDP)** a datos reales y mide qué aporta cada componente.
+
+### 🗂️ Datos
+
+Trayectorias de **457 estudiantes** de Ingeniería Civil en Construcción (cohortes 2010–2016), sobre sus primeros cuatro semestres. Se entrenó con las cohortes 2010–2014 y se evaluó en 2015–2016. El objetivo es la **permanencia** hasta el 5.º semestre.
+
+### 📊 Resultados
+
+Cada pregunta se definió con un criterio de rechazo:
+
+| Pregunta | Resultado | Respuesta |
+|----|----|----|
+| ¿La admisión anticipa la permanencia? | AUC 0,62 (regresión logística) | **Sí, débilmente** |
+| ¿La estrategia de carga se asocia al resultado? | Al simular, los intervalos incluyen el cero | **No concluyente** |
+| ¿Una red recurrente (GRU) supera a la regresión logística? | AUC 0,769 frente a 0,771 | **No se detecta mejora** |
+
+> Se pueden estimar el estado inicial y un predictor de permanencia, pero **la evidencia no alcanza para recomendar una estrategia**. Las diferencias observadas entre estrategias no son causales: quien refuerza ya había reprobado.
+
+### 🚀 Próximos pasos
+
+Usar un objetivo de **avance curricular**, trabajar con asignaturas concretas y sus prerrequisitos, y evaluar políticas con supuestos explícitos.
+
+## 📷 Postales del Congreso
+
+::: {style="display: grid; grid-template-columns: repeat(2, 1fr); grid-gap: 1em;"}
+![](images/img1.jpg){group="ica-2026"}
+
+![](images/img2.jpg){group="ica-2026"}
+
+![](images/img3.jpg){group="ica-2026"}
+
+![](images/img4.jpg){group="ica-2026"}
+:::
+
+## 👏 Agradecimientos
+
+Agradecemos a la organización del congreso y a todas las personas que asistieron a la presentación por sus preguntas y comentarios.

@@ -1,6 +1,7 @@
 ---
 title: "Dorian Villegas R."
 comments: false
+toc: false
 image:  images/dorian.png
 about:
   template: trestles
@@ -18,15 +19,14 @@ about:
 :::
 
 ::: {#hero-heading}
-Hola👋 Mi nombre es Dorian!
+### Hola 👋 Mi nombre es Dorian
 
 - **Profesión**: 🏗️ Ingeniero Civil Industrial
-- **Universidad**: 🎓 Universidad de Tarapacá 
+- **Universidad**: 🎓 Universidad de Tarapacá
 
 ### Intereses
 
-  - ⛏️ Industria minera, innovación y optimización de procesos
-  - 📊 Ciencia de datos y tecnologías aplicadas a la ingeniería
-  - 🚀 Desarrollo de herramientas para toma de decisiones
-
+- ⛏️ Industria minera, innovación y optimización de procesos
+- 📊 Ciencia de datos y tecnologías aplicadas a la ingeniería
+- 🚀 Desarrollo de herramientas para toma de decisiones
 :::

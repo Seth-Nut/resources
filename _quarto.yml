@@ -38,6 +38,8 @@ website:
             href: vale.qmd
           - text: Dorian Villegas
             href: dorian.qmd
+          - text: Patricio Olivares
+            href: pato.qmd
           - text: Seth & Nut
             href: seth-nuth.qmd
     right:

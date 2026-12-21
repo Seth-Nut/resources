@@ -1,0 +1,86 @@
+---
+title: "XXXVIII Congreso Chileno de Educación en Ingeniería"
+subtitle: "Temuco 2026"
+author:
+  - "Francisco Alfaro"
+  - "Valeska Canales"
+  - "Patricio Olivares"
+categories: [educacion, ingenieria, ai]
+date: "2026-10-16"
+image: "images/sochedi.png"
+location: "Universidad Católica de Temuco"
+links:
+- icon: globe
+  icon_pack: fas
+  name: Material
+  url: https://sethnut.com/talks/
+- icon: building-columns
+  icon_pack: fas
+  name: Congreso
+  url: https://sochedi2026.uct.cl/
+- icon: newspaper
+  icon_pack: fas
+  name: Noticia
+  url: https://usm.cl/noticias/feria-de-software-recibe-premio-a-la-innovacion-de-sochedi-por-su-aporte-a-la-formacion-en-ingenieria/
+
+filters:
+  - lightbox
+lightbox: auto
+---
+
+```{r}
+#| echo: false
+#| results: asis
+source(here::here("R/utils.R"))
+read_yaml_talks_pt()
+```
+
+------------------------------------------------------------------------
+
+## 🎉 Participación en SOCHEDI 2026
+
+Participamos en el **XXXVIII Congreso Chileno de Educación en Ingeniería (SOCHEDI 2026)**, realizado de manera presencial los días **14, 15 y 16 de octubre de 2026** en la ciudad de **Temuco**, y organizado por la **Facultad de Ingeniería de la Universidad Católica de Temuco** junto con la **Sociedad Chilena de Educación en Ingeniería**.
+
+Esta edición se desarrolló bajo el eje **“Excelencia en las trayectorias formativas de ingeniería: el desafío ante las brechas entre los perfiles de ingreso y egreso”**, un espacio para analizar y difundir experiencias, estudios y propuestas que contribuyan a comprender y disminuir dichas brechas.
+
+## 💡 Ponencia: *SAT-E*
+
+**“SAT-E: Sistema de alerta temprana multinivel para la detección de riesgo académico y deserción en estudiantes de primer año de Ingeniería”**, presentada por **Francisco Alfaro**, **Valeska Canales** y **Patricio Olivares** (Universidad Técnica Federico Santa María).
+
+La propuesta aborda un momento crítico de la trayectoria formativa: el **primer año**. Su objetivo es detectar a tiempo a estudiantes en riesgo académico o de deserción, para poder actuar antes de que sea tarde.
+
+Durante la presentación se revisó, entre otros antecedentes, la **retención de primer año por sede** (promedio 2019-2025), donde se observan diferencias entre campus: **Casa Central**, **San Joaquín** y **Vitacura** se ubican sobre la referencia nacional, mientras que **Viña del Mar** y **Concepción** quedan bajo ella.
+
+::: {style="display: grid; grid-template-columns: repeat(2, 1fr); grid-gap: 1em;"}
+![](images/img3.jpeg){group="sochedi-2026"}
+
+![](images/img4.jpeg){group="sochedi-2026"}
+:::
+
+## 🏆 Destacado: Premio a la Innovación para la Feria de Software
+
+Durante la cena de cierre del congreso, la **Feria de Software** del **Departamento de Informática de la USM** recibió el **Premio a la Innovación de SOCHEDI**, que distingue iniciativas institucionales que han significado un aporte relevante o un salto de innovación en la formación en ingeniería.
+
+-   **Trayectoria:** creada en **1992**, promueve el aprendizaje práctico a través de soluciones tecnológicas para problemas reales.
+-   **Metodología:** articula asignaturas de los últimos años de Ingeniería Civil Informática en torno a un proyecto integrador (*capstone*).
+-   **Impacto:** más de **700 productos de software** y miles de profesionales formados.
+
+> “La experiencia iniciada hace 35 años en el Departamento de Informática \[...\] demuestra cómo la gestión docente, la incorporación de innovaciones y nuevas metodologías de enseñanza han contribuido significativamente a mejorar la calidad y eficiencia en la formación de ingenieros e ingenieras.”
+>
+> — **Luis Hevia**, profesor que impulsó la iniciativa junto a **Cecilia Reyes**.
+
+📰 [Leer la noticia completa](https://usm.cl/noticias/feria-de-software-recibe-premio-a-la-innovacion-de-sochedi-por-su-aporte-a-la-formacion-en-ingenieria/)
+
+::: {style="display: grid; grid-template-columns: repeat(1, 1fr); grid-gap: 1em; max-width: 60%; margin: auto;"}
+![](images/img2.jpeg){group="sochedi-2026"}
+:::
+
+## 📷 Más fotos del Evento
+
+::: {style="display: grid; grid-template-columns: repeat(1, 1fr); grid-gap: 1em; max-width: 60%; margin: auto;"}
+![](images/img1.jpeg){group="sochedi-2026"}
+:::
+
+## 👏 Agradecimientos
+
+Agradecemos a la organización del congreso y a todas las personas que nos acompañaron con sus preguntas y conversaciones. ¡Y felicitaciones al equipo de la **Feria de Software** por este reconocimiento!

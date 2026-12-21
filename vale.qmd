@@ -1,7 +1,8 @@
 ---
 title: "Valeska Canales P."
 comments: false
-image:  images/vale2.jpeg
+toc: false
+image:  images/vale2.png
 about:
   template: trestles
   links:
@@ -16,7 +17,7 @@ about:
       href: https://github.com/vcanalesp
     - icon: linkedin
       text: LinkedIn
-      href: https://www.linkedin.com/in/vcanalesp/  
+      href: https://www.linkedin.com/in/vcanalesp/
 ---
 
 ::: {.btn-group role="group" aria-label="About"}
@@ -24,16 +25,18 @@ about:
 :::
 
 ::: {#hero-heading}
-Hola👋 Mi nombre es Valeska!
+### Hola 👋 Mi nombre es Valeska
 
--   **Profesión**: 📊 Ingeniera en Bioprocesos
--   **Trabajo actual**:
-    -   💻 Fundadora (Seth&Nut)
-    -   🗨️ Charlista (DUOC UC)
+- **Profesión**: 📊 Ingeniera en Bioprocesos
+- **Trabajo actual**:
+    - 💻 Fundadora (Seth&Nut)
+    - 🗨️ Charlista (DUOC UC)
 
 ### Intereses
 
-💪 Deporte \| 🍰 Pastelería \| 🐶 Perritos
-
-✅ Educación <br> ✅ Visualización <br> ✅ Machine Learning <br> ✅ Inteligencia Artificial
+- ✅ Educación
+- ✅ Visualización
+- ✅ Machine Learning
+- ✅ Inteligencia Artificial
+- 💪 Deporte \| 🍰 Pastelería \| 🐶 Perritos
 :::

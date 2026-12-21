@@ -1,0 +1,92 @@
+---
+title: "LACEA-LAMES 2026 Annual Meeting"
+subtitle: "Lima 2026"
+author:
+  - "Jocelyn Tapia"
+  - "Francisco Alfaro"
+categories: [economia, ai, investigacion]
+date: "2026-11-12"
+image: "images/lacea.webp"
+location: "Lima, Perú"
+links:
+- icon: file-pdf
+  icon_pack: fas
+  name: Presentación
+  url: https://github.com/Seth-Nut/resources/blob/main/talks/es/2026-lacea/lacea.pdf
+- icon: building-columns
+  icon_pack: fas
+  name: Congreso
+  url: https://lacealames2026.org/
+- icon: instagram
+  icon_pack: fab
+  name: Instagram
+  url: https://www.instagram.com/lacealames2026/
+
+filters:
+  - lightbox
+lightbox: auto
+---
+
+```{r}
+#| echo: false
+#| results: asis
+source(here::here("R/utils.R"))
+read_yaml_talks_pt()
+```
+
+------------------------------------------------------------------------
+
+## 🎉 Participación en LACEA-LAMES 2026
+
+Participamos en el encuentro anual **LACEA-LAMES 2026**, un espacio internacional de discusión en **economía y econometría** realizado del **12 al 14 de noviembre de 2026** en **Lima, Perú**, con la **Pontificia Universidad Católica del Perú (PUCP)** como anfitriona.
+
+## 💡 Ponencia: *Crime, Perceived Insecurity, and Housing Prices in Santiago, Chile*
+
+***A Spatial Hedonic and Interpretable ML Approach***, presentada el 12 de noviembre por **Jocelyn Tapia** y **Francisco Alfaro** (Universidad Técnica Federico Santa María).
+
+El estudio analiza cómo los **delitos violentos**, en particular la tasa de homicidios comunal, se relacionan con el **precio de las viviendas** en la Región Metropolitana de Santiago, combinando econometría espacial con *machine learning* interpretable y tratando casas y departamentos como mercados separados.
+
+### 🗂️ Datos
+
+Avisos de venta de los principales portales inmobiliarios chilenos, en dos períodos:
+
+| Período | Casas  | Departamentos | Total  |
+|---------|-------:|--------------:|-------:|
+| 2020    | 19.629 |        32.051 | 51.680 |
+| 2026    | 27.734 |        35.955 | 63.689 |
+
+### ⚙️ Métodos
+
+-   **Econometría:** modelo hedónico (OLS), LASSO y modelo espacial autorregresivo (SAR).
+-   ***Machine learning*:** Random Forest y LightGBM.
+-   **Interpretabilidad:** gráficos de dependencia parcial (PDP) y valores SHAP.
+
+### 📊 Resultados preliminares
+
+-   **Los modelos de árboles predicen mejor:** Random Forest alcanza un R² de **0,871** en casas y **0,920** en departamentos.
+-   **El crimen importa, de forma moderada y estable:** pesa más en departamentos que en casas.
+-   **La relación no es lineal:** los precios caen con fuerza con los primeros homicidios y, pasado un umbral, los homicidios adicionales casi no los reducen más.
+
+> Estos resultados describen asociaciones predictivas, **no efectos causales**. Además, se basan en precios de publicación (no de transacción) y en delitos medidos a nivel comunal.
+
+### 🚀 Próximos pasos
+
+Relacionar los cambios en la criminalidad con los cambios en precios entre 2020 y 2026, usar datos delictuales más finos, incorporar la percepción de inseguridad (ENUSC) y extender el análisis a **Lima, Perú**.
+
+::: {style="display: grid; grid-template-columns: repeat(1, 1fr); grid-gap: 1em;"}
+![](images/img1.jpeg){group="lacea-2026"}
+:::
+
+## 📷 Postales del Encuentro
+
+::: {style="display: grid; grid-template-columns: repeat(3, 1fr); grid-gap: 1em;"}
+![](images/img4.jpg){group="lacea-2026"}
+
+![](images/img3.jpg){group="lacea-2026"}
+
+![](images/img2.jpg){group="lacea-2026"}
+:::
+
+## 👏 Agradecimientos
+
+Agradecemos a la organización del encuentro y a todas las personas que asistieron a la presentación por sus comentarios y sugerencias.

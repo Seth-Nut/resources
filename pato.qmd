@@ -1,0 +1,41 @@
+---
+title: "Patricio Olivares R."
+comments: false
+toc: false
+image:  images/pato.png
+about:
+  template: trestles
+  links:
+    - icon: globe
+      text: USM
+      href: https://electronica.usm.cl/personas/olivares-roncagliolo-patricio/
+    - icon: github
+      text: GitHub
+      href: https://github.com/polivares
+    - icon: person-badge
+      text: ORCID
+      href: https://orcid.org/0000-0003-1712-626X
+---
+
+::: {.btn-group role="group" aria-label="About"}
+<a href="pato.html"> <button type="button" class="btn btn-primary me-md-2 btn-sm">Español</button></a>
+:::
+
+::: {#hero-heading}
+### Hola 👋 Mi nombre es Patricio
+
+- **Profesión**: 📡 Ingeniero Civil Telemático
+- **Grados académicos**:
+    - 🎓 Doctor en Ingeniería Civil Electrónica (UTFSM)
+    - 🎓 Magíster en Ciencias de la Ingeniería Telemática (UTFSM)
+- **Trabajo actual**:
+    - 👨‍🏫 Académico (Departamento de Electrónica, USM)
+
+### Intereses
+
+- ✅ Educación
+- ✅ Ciencia de Datos
+- ✅ Programación
+- ✅ Investigación
+- 🤖 Machine Learning \| 🌀 Sistemas No Lineales \| 🕸️ Redes Complejas
+:::

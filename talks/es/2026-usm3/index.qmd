@@ -1,0 +1,102 @@
+---
+title:  "II Seminario Investigar para Enseñar, Innovar para Aprender en STEM"
+subtitle: "Valparaíso 2026"
+author:
+  - "Francisco Alfaro, Patricio Olivares"
+  - "Valeska Canales, Dorian Villegas"
+categories: [ai, educacion, investigacion]
+date: "2026-10-02"
+image: "images/usm.png"
+location: "USM, Campus Casa Central, Valparaíso"
+links:
+- icon: file-pdf
+  icon_pack: fas
+  name: Póster
+  url: https://github.com/Seth-Nut/resources/blob/main/talks/es/2026-usm3/PosterSIARM.pdf
+- icon: newspaper
+  icon_pack: fas
+  name: Noticia
+  url: https://usm.cl/noticias/usm-reune-a-especialistas-para-impulsar-innovacion-educativa-basada-en-evidencia-en-stem/
+
+
+filters:
+  - lightbox
+lightbox: auto
+---
+
+```{r}
+#| echo: false
+#| results: asis
+source(here::here("R/utils.R"))
+read_yaml_talks_pt()
+```
+
+------------------------------------------------------------------------
+
+## 🎉 Participación en el seminario STEM de la USM
+
+Participamos en la segunda versión del seminario **“Investigar para Enseñar, Innovar para Aprender en STEM”**, organizado por la **Dirección de Pregrado** de la **Universidad Técnica Federico Santa María** en su Campus Casa Central Valparaíso.
+
+La jornada tuvo como eje temático **“Del aula al dato”** y reunió a docentes e investigadores para compartir experiencias sobre el uso de **datos**, **inteligencia artificial** y **metodologías de investigación** en la enseñanza universitaria. El programa incluyó:
+
+-   La charla inaugural de **Diego Cheuquepán**: *“Decisiones pedagógicas basadas en evidencia, datos e inteligencia artificial al servicio del profesorado”*.
+-   Un bloque de **ponencias selectas** sobre investigación e innovación docente.
+-   Una **exposición de pósteres**, donde presentamos SIARM.
+
+## 💡 Póster: *SIARM: IA para acompañar la escritura de memorias de título*
+
+### 🔍 El fenómeno
+
+Escribir la memoria es una de las etapas más exigentes y retrasa la titulación. Además, existe una brecha de percepción: los profesores guía consideran suficiente su retroalimentación, mientras que estudiantes y titulados la describen como irregular y superficial.
+
+### 🧩 La intervención
+
+**SIARM** es una plataforma web de retroalimentación formativa inmediata, basada en la evaluación formativa y el aprendizaje autorregulado. **Complementa al profesor guía; no lo reemplaza.** Funciona como un ciclo de tres componentes:
+
+1.  **Redactor / Evaluador:** la IA evalúa ortografía, coherencia, cohesión y claridad, y prioriza sugerencias.
+2.  **Progreso:** muestra la evolución de los indicadores y genera reportes para el profesor guía.
+3.  **Recursos:** recomienda guías, ejemplos y videos según las debilidades detectadas.
+
+### 📊 Evidencia
+
+Encuestamos a **44 estudiantes y titulados** y a **8 profesores guía**:
+
+-   **Estudiantes:** piden corrección gramatical, apoyo con citas y seguimiento del avance.
+-   **Profesores:** piden que complemente la retroalimentación humana, con monitoreo del avance y reportes de revisiones.
+
+La encuesta valida la necesidad del sistema y el prototipo muestra su factibilidad. El siguiente paso es un **piloto**.
+
+### 🚀 Potencial de replicación
+
+Su arquitectura es modular: para llevarlo a otro campus o disciplina STEM basta ajustar cuatro componentes.
+
+| Componente             | Qué se ajusta                     |
+|------------------------|-----------------------------------|
+| **Modelo de lenguaje** | Por API o instalado localmente    |
+| **Criterios**          | Rúbricas según el tipo de memoria |
+| **Banco de recursos**  | Guías y ejemplos de cada área     |
+| **Inducción docente**  | Sesión breve para profesores guía |
+
+## 📷 Fotos del Evento
+
+::: {style="display: grid; grid-template-columns: repeat(3, 1fr); grid-gap: 1em;"}
+![](images/img4.jpeg){group="seminario-stem"}
+
+![](images/img5.jpeg){group="seminario-stem"}
+
+![](images/img6.jpeg){group="seminario-stem"}
+:::
+
+::: {style="display: grid; grid-template-columns: repeat(1, 1fr); grid-gap: 1em;"}
+![](images/img2.jpeg){group="seminario-stem"}
+:::
+
+::: {style="display: grid; grid-template-columns: repeat(2, 1fr); grid-gap: 1em;"}
+![](images/img1.jpeg){group="seminario-stem"}
+
+![](images/img3.jpeg){group="seminario-stem"}
+:::
+
+## 👏 Agradecimientos
+
+Agradecemos a la **Dirección de Pregrado** por organizar este espacio de intercambio, y a todas las personas que se acercaron a conversar sobre nuestro póster.
